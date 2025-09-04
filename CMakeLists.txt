@@ -17,3 +17,5 @@ set_target_properties(libprov PROPERTIES
   OUTPUT_NAME "prov")
 target_include_directories(libprov PUBLIC include)
 target_include_directories(libprov PRIVATE ${OPENSSL_INCLUDE_DIR})
+
+install(TARGETS libprov)
